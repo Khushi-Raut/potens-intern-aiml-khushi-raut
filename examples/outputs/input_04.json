@@ -1,0 +1,28 @@
+{
+    "input": "Microsoft Outlook closes immediately after opening.",
+    "agent_output": {
+        "category": "Software",
+        "priority": "P2",
+        "next_tool": "escalate_to_human",
+        "confidence": 0.453,
+        "reasoning": [
+            {
+                "step": "Knowledge Base Search",
+                "query": "Microsoft Outlook closes immediately after opening.",
+                "matched_article": "Outlook Not Opening",
+                "confidence": 0.453
+            },
+            {
+                "step": "Historical Ticket Search",
+                "query": "Microsoft Outlook closes immediately after opening.",
+                "matched_ticket": "Unable to login after password reset",
+                "confidence": 0.0
+            },
+            {
+                "step": "Human Escalation",
+                "reason": "Confidence below threshold."
+            }
+        ],
+        "why": "Both semantic searches returned low confidence, therefore the ticket requires manual review."
+    }
+}

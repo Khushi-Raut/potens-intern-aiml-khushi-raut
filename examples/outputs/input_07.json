@@ -1,0 +1,30 @@
+{
+    "input": "I cannot connect to the company Wi-Fi network.",
+    "agent_output": {
+        "category": "Network",
+        "priority": "P1",
+        "next_tool": "draft_acknowledgement",
+        "confidence": 0.604,
+        "reasoning": [
+            {
+                "step": "Knowledge Base Search",
+                "query": "I cannot connect to the company Wi-Fi network.",
+                "matched_article": "Wi-Fi Issues",
+                "confidence": 0.604
+            },
+            {
+                "step": "Historical Ticket Search",
+                "query": "I cannot connect to the company Wi-Fi network.",
+                "matched_ticket": "Unable to login after password reset",
+                "confidence": 0.0
+            },
+            {
+                "step": "Acknowledgement Drafting",
+                "category": "Network",
+                "priority": "P1"
+            }
+        ],
+        "why": "Knowledge base and historical ticket search identified a confident match.",
+        "acknowledgement": "Thank you for contacting the IT Service Desk.\n\nYour request has been classified under 'Network' with priority 'P1'. Our support team has received your request and will begin working on it shortly."
+    }
+}

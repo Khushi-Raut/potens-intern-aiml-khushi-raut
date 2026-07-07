@@ -1,0 +1,28 @@
+{
+    "input": "Please install Microsoft Visio on my laptop.",
+    "agent_output": {
+        "category": "Hardware",
+        "priority": "P2",
+        "next_tool": "escalate_to_human",
+        "confidence": 0.5,
+        "reasoning": [
+            {
+                "step": "Knowledge Base Search",
+                "query": "Please install Microsoft Visio on my laptop.",
+                "matched_article": "Outlook Not Opening",
+                "confidence": 0.244
+            },
+            {
+                "step": "Historical Ticket Search",
+                "query": "Please install Microsoft Visio on my laptop.",
+                "matched_ticket": "Laptop gets extremely hot",
+                "confidence": 0.5
+            },
+            {
+                "step": "Human Escalation",
+                "reason": "Confidence below threshold."
+            }
+        ],
+        "why": "Both semantic searches returned low confidence, therefore the ticket requires manual review."
+    }
+}

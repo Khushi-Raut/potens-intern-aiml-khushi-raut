@@ -1,5 +1,13 @@
 venv/
 __pycache__/
 *.pyc
-outputs/
 .vscode/
+
+# Runtime logs
+logs/user_queries.json
+
+# Runtime outputs
+outputs/
+
+# Keep evaluation outputs
+!examples/outputs/

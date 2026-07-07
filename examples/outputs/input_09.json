@@ -1,0 +1,28 @@
+{
+    "input": "My MFA verification code is not being accepted.",
+    "agent_output": {
+        "category": "Account",
+        "priority": "P2",
+        "next_tool": "escalate_to_human",
+        "confidence": 0.0,
+        "reasoning": [
+            {
+                "step": "Knowledge Base Search",
+                "query": "My MFA verification code is not being accepted.",
+                "matched_article": "Password Reset",
+                "confidence": 0.0
+            },
+            {
+                "step": "Historical Ticket Search",
+                "query": "My MFA verification code is not being accepted.",
+                "matched_ticket": "Unable to login after password reset",
+                "confidence": 0.0
+            },
+            {
+                "step": "Human Escalation",
+                "reason": "Confidence below threshold."
+            }
+        ],
+        "why": "Both semantic searches returned low confidence, therefore the ticket requires manual review."
+    }
+}

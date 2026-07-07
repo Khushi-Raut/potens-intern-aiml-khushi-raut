@@ -1,0 +1,30 @@
+{
+    "input": "I need access to the Finance shared folder for my project.",
+    "agent_output": {
+        "category": "Access Request",
+        "priority": "P0",
+        "next_tool": "draft_acknowledgement",
+        "confidence": 0.866,
+        "reasoning": [
+            {
+                "step": "Knowledge Base Search",
+                "query": "I need access to the Finance shared folder for my project.",
+                "matched_article": "Shared Folder Access",
+                "confidence": 0.532
+            },
+            {
+                "step": "Historical Ticket Search",
+                "query": "I need access to the Finance shared folder for my project.",
+                "matched_ticket": "Need access to shared drive",
+                "confidence": 0.866
+            },
+            {
+                "step": "Acknowledgement Drafting",
+                "category": "Access Request",
+                "priority": "P0"
+            }
+        ],
+        "why": "Knowledge base and historical ticket search identified a confident match.",
+        "acknowledgement": "Thank you for contacting the IT Service Desk.\n\nYour request has been classified under 'Access Request' with priority 'P0'. Our support team has received your request and will begin working on it shortly."
+    }
+}
