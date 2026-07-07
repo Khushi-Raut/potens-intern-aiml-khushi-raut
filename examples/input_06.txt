@@ -1,0 +1,1 @@
+The office printer shows offline even though it is turned on.

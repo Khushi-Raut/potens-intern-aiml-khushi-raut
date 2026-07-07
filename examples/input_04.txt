@@ -1,0 +1,1 @@
+Microsoft Outlook closes immediately after opening.
