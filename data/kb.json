@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Password Reset",
+    "category": "Account",
+    "keywords": ["password", "login", "forgot password"],
+    "solution": "Reset your password using the self-service portal."
+  },
+  {
+    "id": 2,
+    "title": "VPN Connection",
+    "category": "Network",
+    "keywords": ["vpn", "remote access", "connection"],
+    "solution": "Restart the VPN client and reconnect."
+  },
+  {
+    "id": 3,
+    "title": "Wi-Fi Issues",
+    "category": "Network",
+    "keywords": ["wifi", "internet", "network"],
+    "solution": "Reconnect to the corporate Wi-Fi and restart your router."
+  },
+  {
+    "id": 4,
+    "title": "Blue Screen Error",
+    "category": "Hardware",
+    "keywords": ["blue screen", "bsod", "crash"],
+    "solution": "Run hardware diagnostics and contact IT support."
+  },
+  {
+    "id": 5,
+    "title": "Laptop Overheating",
+    "category": "Hardware",
+    "keywords": ["overheating", "fan", "temperature"],
+    "solution": "Clean air vents and check the cooling system."
+  },
+  {
+    "id": 6,
+    "title": "Outlook Not Opening",
+    "category": "Software",
+    "keywords": ["outlook", "email"],
+    "solution": "Repair Microsoft Outlook installation."
+  },
+  {
+    "id": 7,
+    "title": "Software Installation",
+    "category": "Software",
+    "keywords": ["install", "software"],
+    "solution": "Request software through the company portal."
+  },
+  {
+    "id": 8,
+    "title": "Printer Offline",
+    "category": "Hardware",
+    "keywords": ["printer", "offline"],
+    "solution": "Restart the printer and verify the network connection."
+  },
+  {
+    "id": 9,
+    "title": "Shared Folder Access",
+    "category": "Access Request",
+    "keywords": ["shared folder", "permission", "access"],
+    "solution": "Submit an access request through IT."
+  },
+  {
+    "id": 10,
+    "title": "MFA Verification",
+    "category": "Account",
+    "keywords": ["mfa", "verification", "authentication"],
+    "solution": "Re-register your MFA device."
+  }
+]

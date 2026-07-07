@@ -1,0 +1,37 @@
+[
+  {
+    "id": 101,
+    "issue": "Unable to login after password reset",
+    "category": "Account",
+    "priority": "P1",
+    "status": "Resolved"
+  },
+  {
+    "id": 102,
+    "issue": "VPN disconnects every few minutes",
+    "category": "Network",
+    "priority": "P1",
+    "status": "Resolved"
+  },
+  {
+    "id": 103,
+    "issue": "Laptop gets extremely hot",
+    "category": "Hardware",
+    "priority": "P1",
+    "status": "Resolved"
+  },
+  {
+    "id": 104,
+    "issue": "Printer is offline",
+    "category": "Hardware",
+    "priority": "P2",
+    "status": "Resolved"
+  },
+  {
+    "id": 105,
+    "issue": "Need access to shared drive",
+    "category": "Access Request",
+    "priority": "P2",
+    "status": "Resolved"
+  }
+]
