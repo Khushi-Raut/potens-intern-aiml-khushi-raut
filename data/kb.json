@@ -3,70 +3,80 @@
     "id": 1,
     "title": "Password Reset",
     "category": "Account",
-    "keywords": ["password", "login", "forgot password"],
+    "priority_hint": "P1",
+    "content": "The user is unable to sign in because they forgot their password, the password has expired, or their login credentials are invalid.",
     "solution": "Reset your password using the self-service portal."
   },
   {
     "id": 2,
     "title": "VPN Connection",
     "category": "Network",
-    "keywords": ["vpn", "remote access", "connection"],
-    "solution": "Restart the VPN client and reconnect."
+    "priority_hint": "P1",
+    "content": "The user cannot connect to the corporate VPN, experiences connection timeouts, or gets disconnected while working remotely.",
+    "solution": "Restart the VPN client and reconnect. Verify internet connectivity if the problem persists."
   },
   {
     "id": 3,
     "title": "Wi-Fi Issues",
     "category": "Network",
-    "keywords": ["wifi", "internet", "network"],
-    "solution": "Reconnect to the corporate Wi-Fi and restart your router."
+    "priority_hint": "P2",
+    "content": "The device cannot connect to the office Wi-Fi, frequently disconnects, or has no internet access over the wireless network.",
+    "solution": "Reconnect to the corporate Wi-Fi, restart the router if applicable, and check network settings."
   },
   {
     "id": 4,
     "title": "Blue Screen Error",
     "category": "Hardware",
-    "keywords": ["blue screen", "bsod", "crash"],
-    "solution": "Run hardware diagnostics and contact IT support."
+    "priority_hint": "P0",
+    "content": "The laptop or desktop crashes with a blue screen, restarts unexpectedly, or displays a BSOD during normal operation.",
+    "solution": "Run hardware diagnostics and contact IT support immediately."
   },
   {
     "id": 5,
     "title": "Laptop Overheating",
     "category": "Hardware",
-    "keywords": ["overheating", "fan", "temperature"],
-    "solution": "Clean air vents and check the cooling system."
+    "priority_hint": "P1",
+    "content": "The laptop becomes unusually hot, the cooling fan runs continuously, or the system shuts down because of high temperature.",
+    "solution": "Clean the air vents, ensure proper ventilation, and inspect the cooling system."
   },
   {
     "id": 6,
     "title": "Outlook Not Opening",
     "category": "Software",
-    "keywords": ["outlook", "email"],
-    "solution": "Repair Microsoft Outlook installation."
+    "priority_hint": "P2",
+    "content": "Microsoft Outlook fails to start, crashes on launch, freezes during startup, or cannot open the user's mailbox.",
+    "solution": "Repair the Microsoft Outlook installation and restart the application."
   },
   {
     "id": 7,
     "title": "Software Installation",
     "category": "Software",
-    "keywords": ["install", "software"],
-    "solution": "Request software through the company portal."
+    "priority_hint": "P2",
+    "content": "The user needs new software installed, requests access to an application, or requires a licensed program for work.",
+    "solution": "Submit a software installation request through the company software portal."
   },
   {
     "id": 8,
     "title": "Printer Offline",
     "category": "Hardware",
-    "keywords": ["printer", "offline"],
-    "solution": "Restart the printer and verify the network connection."
+    "priority_hint": "P2",
+    "content": "The printer appears offline, does not respond to print jobs, or cannot be reached over the office network.",
+    "solution": "Restart the printer and verify that it is connected to the network."
   },
   {
     "id": 9,
     "title": "Shared Folder Access",
     "category": "Access Request",
-    "keywords": ["shared folder", "permission", "access"],
-    "solution": "Submit an access request through IT."
+    "priority_hint": "P2",
+    "content": "The user cannot open a shared folder, needs additional permissions, or requires access to a departmental drive.",
+    "solution": "Submit an access request for approval through the IT service portal."
   },
   {
     "id": 10,
     "title": "MFA Verification",
     "category": "Account",
-    "keywords": ["mfa", "verification", "authentication"],
-    "solution": "Re-register your MFA device."
+    "priority_hint": "P1",
+    "content": "The user cannot complete multi-factor authentication, lost their authentication device, or is unable to verify their identity.",
+    "solution": "Re-register the MFA device or contact IT support to reset multi-factor authentication."
   }
 ]
