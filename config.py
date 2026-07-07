@@ -31,3 +31,7 @@ TOOLS = [
     "draft_acknowledgement",
     "escalate_to_human"
 ]
+
+# File paths
+KB_PATH = "data/kb.json"
+TICKETS_PATH = "data/tickets.json"
